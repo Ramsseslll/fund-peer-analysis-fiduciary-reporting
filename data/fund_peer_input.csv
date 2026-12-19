@@ -1,0 +1,13 @@
+fund_id,fund_name,vehicle,peer_group,strategy,benchmark,aum_usd_m,advisory_fee_pct,distribution_fee_pct,other_expenses_pct,reported_expense_ratio_pct,return_1y_pct,benchmark_1y_pct,return_3y_ann_pct,benchmark_3y_ann_pct,data_as_of,nav_per_share_usd,market_price_usd,record_source
+EQ-01,Northbridge Equity Index,ETF,US Equity,Index,US Large-Cap Index,2400,0.0015,0,0.0004,0.0019,0.121,0.125,0.110,0.111,2026-09-30,,,Constructed
+EQ-02,Cedar Active Equity,Mutual Fund,US Equity,Active,US Large-Cap Index,850,0.0058,0.0010,0.0008,0.0076,0.102,0.125,0.091,0.111,2026-09-30,,,Constructed
+EQ-03,Crestline Equity Opportunities,Closed-End Fund,US Equity,Active,US Large-Cap Index,310,0.0080,0,0.0020,0.0100,0.090,0.125,0.082,0.111,2026-09-30,15.20,14.40,Constructed
+EQ-04,Oakridge Equity Portfolio,Mutual Fund,US Equity,Active,US Large-Cap Index,640,0.0065,0.0015,0.0012,0.0092,0.145,0.125,0.115,0.111,2026-09-30,,,Constructed
+GL-01,Meridian Global Index,ETF,Global Equity,Index,Global Equity Index,1280,0.0022,0,0.0005,0.0027,0.100,0.105,0.087,0.090,2026-09-30,,,Constructed
+GL-02,Atlas Global Opportunities,Mutual Fund,Global Equity,Active,Global Equity Index,510,0.0064,0.0010,0.0011,0.0085,0.112,0.105,0.094,0.090,2026-09-30,,,Constructed
+GL-03,Mariner International Holdings,Closed-End Fund,Global Equity,Active,Global Equity Index,260,0.0077,0,0.0020,0.0097,0.090,0.105,0.084,0.090,2026-09-30,12.10,11.50,Constructed
+GL-04,Willow Global Growth,Mutual Fund,Global Equity,Active,Global Equity Index,390,0.0063,0.0010,0.0010,0.0083,0.096,,0.091,0.090,2026-09-30,,,Constructed
+BD-01,Harbor Aggregate Bond,ETF,Core Bond,Index,US Aggregate Bond Index,1670,0.0018,0,0.0003,0.0021,0.049,0.052,0.039,0.040,2026-09-30,,,Constructed
+BD-02,Riverstone Income Portfolio,Mutual Fund,Core Bond,Active,US Aggregate Bond Index,770,0.0048,0.0010,0.0010,0.0068,0.057,0.052,0.041,0.040,2026-09-30,,,Constructed
+BD-03,Beacon Fixed-Income Trust,Closed-End Fund,Core Bond,Active,US Aggregate Bond Index,220,0.0082,0,0.0030,0.0122,0.063,0.052,0.048,0.040,2026-09-30,10.30,10.10,Constructed
+BD-04,Stonebridge Core Bond,Mutual Fund,Core Bond,Active,US Aggregate Bond Index,455,0.0039,0.0007,0.0008,0.0054,0.046,0.052,0.036,0.040,2026-03-31,,,Constructed

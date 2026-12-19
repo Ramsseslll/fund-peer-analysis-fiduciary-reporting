@@ -1,0 +1,4 @@
+fund_id,peer_group,control,status,next_step
+GL-04,Global Equity,One-year benchmark return unavailable,OPEN,Confirm source record and document correction
+BD-03,Core Bond,Expense components differ from reported total,OPEN,Confirm source record and document correction
+BD-04,Core Bond,Source date is older than review window,OPEN,Confirm source record and document correction

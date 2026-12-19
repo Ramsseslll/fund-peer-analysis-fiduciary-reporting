@@ -1,0 +1,23 @@
+test_cef_discount (test_peer_analysis.PeerAnalysisTests.test_cef_discount) ... ok
+test_cef_missing_price_flagged (test_peer_analysis.PeerAnalysisTests.test_cef_missing_price_flagged) ... ok
+test_dataset_has_twelve_unique_ids (test_peer_analysis.PeerAnalysisTests.test_dataset_has_twelve_unique_ids) ... ok
+test_duplicate_ids_rejected (test_peer_analysis.PeerAnalysisTests.test_duplicate_ids_rejected) ... ok
+test_fee_aggregation (test_peer_analysis.PeerAnalysisTests.test_fee_aggregation) ... ok
+test_fee_gap_detected (test_peer_analysis.PeerAnalysisTests.test_fee_gap_detected) ... ok
+test_four_funds_per_group (test_peer_analysis.PeerAnalysisTests.test_four_funds_per_group) ... ok
+test_future_date_rejected (test_peer_analysis.PeerAnalysisTests.test_future_date_rejected) ... ok
+test_missing_benchmark_detected (test_peer_analysis.PeerAnalysisTests.test_missing_benchmark_detected) ... ok
+test_negative_fee_rejected (test_peer_analysis.PeerAnalysisTests.test_negative_fee_rejected) ... ok
+test_no_false_positive (test_peer_analysis.PeerAnalysisTests.test_no_false_positive) ... ok
+test_peer_average (test_peer_analysis.PeerAnalysisTests.test_peer_average) ... ok
+test_report_outputs (test_peer_analysis.PeerAnalysisTests.test_report_outputs) ... ok
+test_return_alpha_in_percentage_points (test_peer_analysis.PeerAnalysisTests.test_return_alpha_in_percentage_points) ... ok
+test_stale_record_detected (test_peer_analysis.PeerAnalysisTests.test_stale_record_detected) ... ok
+test_three_expected_review_funds (test_peer_analysis.PeerAnalysisTests.test_three_expected_review_funds) ... ok
+test_three_peer_groups (test_peer_analysis.PeerAnalysisTests.test_three_peer_groups) ... ok
+test_vehicle_mix (test_peer_analysis.PeerAnalysisTests.test_vehicle_mix) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.003s
+
+OK

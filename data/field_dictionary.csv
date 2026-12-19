@@ -1,0 +1,20 @@
+field,unit,meaning
+fund_id,text,Unique internal fund identifier
+fund_name,text,Constructed fund label
+vehicle,text,Mutual Fund or ETF or Closed-End Fund
+peer_group,text,Declared investment objective group
+strategy,text,Index or Active
+benchmark,text,Named illustrative reference index
+aum_usd_m,USD millions,Illustrative fund assets under management
+advisory_fee_pct,decimal fraction,Advisory expense as proportion of net assets
+distribution_fee_pct,decimal fraction,Distribution/service expense as proportion of net assets
+other_expenses_pct,decimal fraction,Other operating expenses as proportion of net assets
+reported_expense_ratio_pct,decimal fraction,Stated total annual fund expense ratio
+return_1y_pct,decimal fraction,One-year fund total return
+benchmark_1y_pct,decimal fraction,One-year reference benchmark return
+return_3y_ann_pct,decimal fraction,Three-year annualised fund return
+benchmark_3y_ann_pct,decimal fraction,Three-year annualised benchmark return
+data_as_of,YYYY-MM-DD,Record's as-of date
+nav_per_share_usd,USD,Closed-end NAV per share where applicable
+market_price_usd,USD,Closed-end market price per share where applicable
+record_source,text,Origin of fund-level values

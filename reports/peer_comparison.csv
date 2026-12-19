@@ -1,0 +1,13 @@
+fund_id,fund_name,peer_group,vehicle,reported_fee_pct,fee_component_total_pct,fee_difference_bps,peer_average_fee_pct,fee_minus_peer_bps,return_1y_pct,benchmark_1y_pct,excess_return_1y_pp,excess_return_3y_pp,cef_premium_discount_pct,record_age_days,control_status
+EQ-01,Northbridge Equity Index,US Equity,ETF,0.00190,0.00190,0.00000,0.00717,-52.80000,0.12100,0.12500,-0.40000,-0.10000,,0,CLEAR
+EQ-02,Cedar Active Equity,US Equity,Mutual Fund,0.00760,0.00760,0.00000,0.00717,4.20000,0.10200,0.12500,-2.30000,-2.00000,,0,CLEAR
+EQ-03,Crestline Equity Opportunities,US Equity,Closed-End Fund,0.01000,0.01000,0.00000,0.00717,28.30000,0.09000,0.12500,-3.50000,-2.90000,-0.05263,0,CLEAR
+EQ-04,Oakridge Equity Portfolio,US Equity,Mutual Fund,0.00920,0.00920,0.00000,0.00717,20.20000,0.14500,0.12500,2.00000,0.40000,,0,CLEAR
+GL-01,Meridian Global Index,Global Equity,ETF,0.00270,0.00270,0.00000,0.00730,-46.00000,0.10000,0.10500,-0.50000,-0.30000,,0,CLEAR
+GL-02,Atlas Global Opportunities,Global Equity,Mutual Fund,0.00850,0.00850,0.00000,0.00730,12.00000,0.11200,0.10500,0.70000,0.40000,,0,CLEAR
+GL-03,Mariner International Holdings,Global Equity,Closed-End Fund,0.00970,0.00970,0.00000,0.00730,24.00000,0.09000,0.10500,-1.50000,-0.60000,-0.04959,0,CLEAR
+GL-04,Willow Global Growth,Global Equity,Mutual Fund,0.00830,0.00830,0.00000,0.00730,10.00000,0.09600,,,0.10000,,0,REVIEW
+BD-01,Harbor Aggregate Bond,Core Bond,ETF,0.00210,0.00210,0.00000,0.00662,-45.20000,0.04900,0.05200,-0.30000,-0.10000,,0,CLEAR
+BD-02,Riverstone Income Portfolio,Core Bond,Mutual Fund,0.00680,0.00680,0.00000,0.00662,1.70000,0.05700,0.05200,0.50000,0.10000,,0,CLEAR
+BD-03,Beacon Fixed-Income Trust,Core Bond,Closed-End Fund,0.01220,0.01120,10.00000,0.00662,55.80000,0.06300,0.05200,1.10000,0.80000,-0.01942,0,REVIEW
+BD-04,Stonebridge Core Bond,Core Bond,Mutual Fund,0.00540,0.00540,0.00000,0.00662,-12.20000,0.04600,0.05200,-0.60000,-0.40000,,183,REVIEW
