@@ -97,4 +97,14 @@ class PeerAnalysisTests(unittest.TestCase):
     def test_three_expected_review_funds(self):
         self.assertEqual({r['fund_id'] for r in self.results if r['control_status']=='REVIEW'}, {'GL-04','BD-03','BD-04'})
 
+    def test_report_coverage_and_groups_are_data_driven(self):
+        with TemporaryDirectory() as tmp:
+            rows=self.results[:1]
+            peer_group=rows[0]['peer_group']
+            write_outputs(rows,{peer_group:self.peers[peer_group]},Path(tmp))
+            report=(Path(tmp)/'peer_review_summary.md').read_text(encoding='utf-8')
+            self.assertIn('**Coverage:** 1 fund record across 1 investment peer group',report)
+            self.assertNotIn('**Coverage:** 12 fund records',report)
+
+
 if __name__=='__main__':unittest.main()

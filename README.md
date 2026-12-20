@@ -1,5 +1,23 @@
 # Fund Peer Analysis & Fiduciary Reporting
 
+## Quick start — GUI and terminal
+
+**Local interactive dashboard** (Python 3.11+ recommended):
+
+```bash
+python -m pip install -r requirements-gui.txt -r requirements-charts.txt
+python gui_app.py
+```
+
+The interface opens in your browser at `http://127.0.0.1:7860`. Select **Run analysis**, then inspect tables and reports or download available exports. The terminal-only workflow is preserved:
+
+```bash
+python -m src.peer_analysis
+python -m src.make_charts
+```
+
+**Important:** Original workbook and presentation deliverables are fixed illustrative scenarios, not live reconciled ledgers. Re-running the Python analysis refreshes the applicable text/CSV/JSON outputs; it does not re-author Excel, PDF, DOCX or PowerPoint. See [GUI instructions](README_GUI.md) and [quality/review notes](docs/release_quality.md) for precise file behaviour.
+
 An Excel-led investment-fund research project supported by reproducible Python calculations, data-quality checks and a concise advisory information-review pack.
 
 The analysis compares **12 fund profiles** across US Equity, Global Equity and Core Bond peer groups. It examines annual operating expenses, benchmark-relative performance, fund structure and differences between closed-end market price and net asset value.
@@ -63,3 +81,14 @@ Open the workbook in Excel to inspect the formulas and the supporting source rec
 Peer group comparisons are organised around the stated investment mandate. Fee differences are expressed in basis points; benchmark-relative returns are expressed in percentage points. Missing observations remain open items rather than being interpreted as zero.
 
 The advisory information checklist draws on published SEC guidance about investment advisory contract oversight, including fees, performance, comparable funds, profitability and economies of scale. It is an analytical information pack rather than a board determination. Source links and limitations are documented in [`docs/methodology.md`](docs/methodology.md).
+
+## Interactive dashboard
+
+Run the Python analysis with a local browser interface:
+
+```bash
+python -m pip install -r requirements-gui.txt
+python gui_app.py
+```
+
+Full setup and usage: [README_GUI.md](README_GUI.md).

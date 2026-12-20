@@ -1,0 +1,35 @@
+{
+  "title": "Fund Peer Analysis & Fiduciary Reporting",
+  "subtitle": "Peer-group comparisons, fund fees, benchmark-relative returns and review documentation.",
+  "commands": [
+    [
+      "{python}",
+      "-m",
+      "src.peer_analysis"
+    ],
+    [
+      "{python}",
+      "-m",
+      "src.make_charts"
+    ]
+  ],
+  "primary": "reports/peer_comparison.csv",
+  "secondary": "reports/review_log.csv",
+  "markdown": "reports/peer_review_summary.md",
+  "images": [
+    "reports/peer_expense_comparison.png",
+    "reports/fee_vs_return.png",
+    "reports/workbook_overview.png"
+  ],
+  "files": [
+    "reports/peer_comparison.csv",
+    "reports/review_log.csv",
+    "reports/peer_review_summary.md",
+    "workbook/fund_peer_review.xlsx",
+    "reports/peer_review_note.pdf",
+    "reports/fund_review_briefing.pptx"
+  ],
+  "timeout": 70,
+  "focus": "Peer selection, expense ratios, benchmark comparisons and record-quality checks.",
+  "static_notice": "The Excel workbook, PDF, DOCX and PPTX are fixed reference deliverables. Run analysis regenerates the peer CSV, review log, markdown summary and Python charts, not those documents."
+}

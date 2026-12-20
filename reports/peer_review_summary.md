@@ -1,7 +1,7 @@
 # Fund Peer Analysis | Review Summary
 
 **Review date:** 30 September 2026  
-**Coverage:** 12 fund records across three investment peer groups  
+**Coverage:** 12 fund records across 3 investment peer groups  
 **Data:** Constructed fund-level inputs for a reproducible comparative analysis
 
 ## Review overview
@@ -15,9 +15,9 @@
 
 | Peer group | Funds | Average expense ratio | Median expense ratio | Complete 1Y comparisons |
 |---|---:|---:|---:|---:|
-| US Equity | 4 | 0.72% | 0.84% | 4/4 |
-| Global Equity | 4 | 0.73% | 0.84% | 3/4 |
 | Core Bond | 4 | 0.66% | 0.61% | 4/4 |
+| Global Equity | 4 | 0.73% | 0.84% | 3/4 |
+| US Equity | 4 | 0.72% | 0.84% | 4/4 |
 
 ## Items for follow-up
 

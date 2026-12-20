@@ -161,7 +161,7 @@ def write_outputs(results: list[dict], peers: dict[str, dict], output: Path = OU
     line = [
         "# Fund Peer Analysis | Review Summary", "",
         "**Review date:** 30 September 2026  ",
-        "**Coverage:** 12 fund records across three investment peer groups  ",
+        f"**Coverage:** {len(results)} fund record{'s' if len(results) != 1 else ''} across {len(peers)} investment peer group{'s' if len(peers) != 1 else ''}  ",
         "**Data:** Constructed fund-level inputs for a reproducible comparative analysis", "",
         "## Review overview", "",
         f"- {len(results)} records assessed; {review_count} funds have data-quality items requiring review.",
@@ -172,7 +172,7 @@ def write_outputs(results: list[dict], peers: dict[str, dict], output: Path = OU
         "| Peer group | Funds | Average expense ratio | Median expense ratio | Complete 1Y comparisons |",
         "|---|---:|---:|---:|---:|",
     ]
-    for key in ("US Equity", "Global Equity", "Core Bond"):
+    for key in sorted(peers):
         p = peers[key]
         line.append(f"| {key} | {p['count']} | {p['average_expense_ratio_pct']:.2%} | {p['median_expense_ratio_pct']:.2%} | {p['valid_1y_comparisons']}/{p['count']} |")
     line.extend(["", "## Items for follow-up", ""])

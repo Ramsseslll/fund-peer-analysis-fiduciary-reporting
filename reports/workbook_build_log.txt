@@ -1,0 +1,19 @@
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Worksheet "Dashboard" is missing a required sheetId.
+Dashboard!A7:G12 {"kind":"table","sheet":"Dashboard","address":"A7:G12","rows":6,"cols":7,"values":[["Metric","Value","Peer group","Avg fee","Avg fund 1Y","Avg benchmark 1Y","Review items"],["Funds reviewed",12,"   US Equity",0.007175,0.11449999999999999,0.125,0],["Peer groups",3,"   Global Equity",0.007300000000000001,0.0995,0.105,1],["Items for review",3,"   Core Bond",0.006625000000000001,0.053750000000000006,0.052,2],["ETF records",3,null,null,null,null,null],["Closed-end records",3,null,null,null,null,null]]}
+Peer_Summary!A7:H11 {"kind":"table","sheet":"Peer_Summary","address":"A7:H11","rows":5,"cols":8,"values":[["Peer group","Funds","Avg fee","Median fee","Avg 1Y fund","Avg 1Y benchmark","Avg 1Y excess (pp)","Review items"],["US Equity",4,0.007175,0.0084,0.11449999999999999,0.125,-1.0499999999999998,0],["Global Equity",4,0.007300000000000001,0.008400000000000001,0.0995,0.105,-0.43333333333333335,1],["Core Bond",4,0.006625000000000001,0.0060999999999999995,0.053750000000000006,0.052,0.17500000000000002,2],[null,null,null,null,null,null,null,null]]}
+Peer_Comparison!A7:P9 {"kind":"table","sheet":"Peer_Comparison","address":"A7:P9","rows":3,"cols":16,"values":[["Fund ID","Fund","Peer group","Vehicle","Reported fee","Components total","Fee gap (bps)","1Y excess (pp)","3Y excess (pp)","Peer mean fee","Vs peer (bps)","Fund 1Y","Benchmark 1Y","CEF price / NAV","Age (days)","Data check"],["EQ-01","Northbridge Equity Index","US Equity","ETF",0.0019,0.0019,0,-0.4,-0.1,0.007175,-52.7,0.121,0.125,"",0,"CLEAR"],["EQ-02","Cedar Active Equity","US Equity","Mutual Fund",0.0076,0.0076,0,-2.3,-2,0.007175,4.3,0.102,0.125,"",0,"CLEAR"]]}
+ERRORS: {"kind":"notice","message":"Cell search matched 0 entries."}
+EXPORTED /mnt/data/fund-peer-analysis-fiduciary-reporting/workbook/fund_peer_review.xlsx 17631
+RENDERED workbook_overview.png
+RENDERED peer_statistics.png
